@@ -7,6 +7,7 @@
 <meta name="description" content="Product detail.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo:wght@400;600;700&amp;family=Archivo+Black&amp;family=Road+Rage&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="fonts.css">
 </head>
 <body>
 <div class="rts">
@@ -30,9 +31,9 @@
 </header>
 
 <section class="sec" aria-label="Product" style="padding-top: 40px;">
-  <nav class="crumb" aria-label="Breadcrumb" style="margin-bottom: 28px;"><ol><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li aria-current="page">Band tee</li></ol></nav>
+  <nav class="crumb" aria-label="Breadcrumb" style="margin-bottom: 28px;"><ol><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li aria-current="page" data-pdp-crumb>Band tee</li></ol></nav>
 
-  <div class="pdp">
+  <div class="pdp" data-pdp>
     <div class="gal">
       <div class="thumbs">
         <div class="cimg">Img 1</div>
@@ -40,7 +41,7 @@
         <div class="cimg">Img 3</div>
         <div class="cimg">Img 4</div>
       </div>
-      <div class="cimg" role="img" aria-label="Main product photo placeholder" style="box-shadow: 10px 10px 0 #1E1A19; font-size: 13px;">
+      <div class="cimg" data-pdp-main role="img" aria-label="Main product photo placeholder" style="box-shadow: 10px 10px 0 #1E1A19; font-size: 13px;">
         
         
         <span class="ctag">1 of 1</span>
@@ -50,25 +51,25 @@
 
     <div class="info">
       <span class="tape">Secondhand / ships once</span>
-      <h1 class="disp pname ink">Band tee</h1>
-      <p class="pprice disp">$00</p>
-      <p style="color: var(--muted);">Product story and flaw notes go here. Call out stains, rips and repairs honestly. That is the charm.</p>
+      <h1 class="disp pname ink" data-pdp-name>Band tee</h1>
+      <p class="pprice disp" data-pdp-price>$00</p>
+      <p data-pdp-story style="color: var(--muted);">Product story and flaw notes go here. Call out stains, rips and repairs honestly. That is the charm.</p>
 
       <div style="width: 100%;">
         <p class="lbl" id="size-label" style="margin-bottom: 10px;">Size</p>
-        <div class="sizes" role="group" aria-labelledby="size-label">
+        <div class="sizes" data-pdp-sizes role="group" aria-labelledby="size-label">
           <button class="size" type="button" aria-pressed="false">S</button><button class="size" type="button" aria-pressed="true">M</button><button class="size" type="button" aria-pressed="false">L</button><button class="size" type="button" aria-pressed="false">XL</button>
         </div>
       </div>
 
-      <a class="btn btn-solid btn-block" href="cart.html">Add to cart</a>
+      <button class="btn btn-solid btn-block" type="button" data-pdp-add="">Add to cart</button>
       <button class="btn btn-block" type="button">Save for later</button>
 
       <dl class="spec">
-        <div><dt>Condition</dt><dd>Worn in</dd></div>
-        <div><dt>Era</dt><dd>[Decade]</dd></div>
-        <div><dt>Pit to pit</dt><dd>00 in</dd></div>
-        <div><dt>Length</dt><dd>00 in</dd></div>
+        <div><dt>Condition</dt><dd data-pdp-condition>Worn in</dd></div>
+        <div><dt>Era</dt><dd data-pdp-era>[Decade]</dd></div>
+        <div><dt>Pit to pit</dt><dd data-pdp-pit>00 in</dd></div>
+        <div><dt>Length</dt><dd data-pdp-length>00 in</dd></div>
       </dl>
 
       <div class="acc">
@@ -94,89 +95,7 @@
     <h2 class="disp h2 ink" id="more-title">More pulls</h2>
     <a class="tlink" href="shop.html">View all</a>
   </div>
-  <ul class="grid4">
-    
-      <li class="pcard">
-        <a class="pc-head" href="product.html">
-          <h3 class="pc-title">Flannel shirt</h3>
-          <p class="pc-sub">M / Good</p>
-        </a>
-        <a class="pc-media" href="product.html" aria-label="View Flannel shirt">
-          <div class="cimg">
-            <span class="ctag">New</span>
-            Photo
-          </div>
-        </a>
-        <div class="pc-foot">
-          <span class="disp pc-price">$00</span>
-          <button class="pc-add" type="button" aria-label="Add Flannel shirt to cart" aria-pressed="false">
-            <svg class="ic-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 4v16M4 12h16"></path></svg>
-            <svg class="ic-check" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>
-          </button>
-        </div>
-      </li>
-    
-      <li class="pcard">
-        <a class="pc-head" href="product.html">
-          <h3 class="pc-title">Denim jacket</h3>
-          <p class="pc-sub">XL / Distressed</p>
-        </a>
-        <a class="pc-media" href="product.html" aria-label="View Denim jacket">
-          <div class="cimg">
-            <span class="ctag">1 of 1</span>
-            Photo
-          </div>
-        </a>
-        <div class="pc-foot">
-          <span class="disp pc-price">$00</span>
-          <button class="pc-add" type="button" aria-label="Add Denim jacket to cart" aria-pressed="false">
-            <svg class="ic-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 4v16M4 12h16"></path></svg>
-            <svg class="ic-check" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>
-          </button>
-        </div>
-      </li>
-    
-      <li class="pcard">
-        <a class="pc-head" href="product.html">
-          <h3 class="pc-title">Leather belt</h3>
-          <p class="pc-sub">One size / Good</p>
-        </a>
-        <a class="pc-media" href="product.html" aria-label="View Leather belt">
-          <div class="cimg">
-            <span class="ctag">Local pick</span>
-            Photo
-          </div>
-        </a>
-        <div class="pc-foot">
-          <span class="disp pc-price">$00</span>
-          <button class="pc-add" type="button" aria-label="Add Leather belt to cart" aria-pressed="false">
-            <svg class="ic-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 4v16M4 12h16"></path></svg>
-            <svg class="ic-check" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>
-          </button>
-        </div>
-      </li>
-    
-      <li class="pcard">
-        <a class="pc-head" href="product.html">
-          <h3 class="pc-title">Sequin top</h3>
-          <p class="pc-sub">S / Mint</p>
-        </a>
-        <a class="pc-media" href="product.html" aria-label="View Sequin top">
-          <div class="cimg">
-            <span class="ctag">New</span>
-            Photo
-          </div>
-        </a>
-        <div class="pc-foot">
-          <span class="disp pc-price">$00</span>
-          <button class="pc-add" type="button" aria-label="Add Sequin top to cart" aria-pressed="false">
-            <svg class="ic-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 4v16M4 12h16"></path></svg>
-            <svg class="ic-check" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>
-          </button>
-        </div>
-      </li>
-    
-  </ul>
+  <ul class="grid4" data-grid="more"></ul>
 </section>
 
 <footer class="ftr" id="about">
@@ -218,6 +137,8 @@
 </svg>
 
 </div>
+<script src="store.js"></script>
+<script src="render.js"></script>
 <script src="design.js"></script>
 </body>
 </html>

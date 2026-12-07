@@ -6,6 +6,7 @@
 <title>Cart | Ripped to Shreds</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo:wght@400;600;700&amp;family=Archivo+Black&amp;family=Road+Rage&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="pages.css">
 </head>
 <body>
@@ -41,51 +42,14 @@
   <section class="sec" aria-label="Cart contents">
     <div class="wrap">
       <div class="cart-layout">
-        <ul class="line-items">
-        <li class="line-item">
-          <div class="ph" role="img" aria-label="Product image placeholder">Image</div>
-          <div class="line-meta">
-            <span class="card-tag" style="align-self:flex-start;">Tag</span>
-            <h3><a href="product.html">Product Title</a></h3>
-            <span class="card-meta">Size / Condition</span>
-            <span class="card-price">$00</span>
-          </div>
-          <div class="line-actions">
-            <button class="btn btn--sm" type="button">Remove</button>
-          </div>
-        </li>
-        <li class="line-item">
-          <div class="ph" role="img" aria-label="Product image placeholder">Image</div>
-          <div class="line-meta">
-            <span class="card-tag" style="align-self:flex-start;">Tag</span>
-            <h3><a href="product.html">Product Title</a></h3>
-            <span class="card-meta">Size / Condition</span>
-            <span class="card-price">$00</span>
-          </div>
-          <div class="line-actions">
-            <button class="btn btn--sm" type="button">Remove</button>
-          </div>
-        </li>
-        <li class="line-item">
-          <div class="ph" role="img" aria-label="Product image placeholder">Image</div>
-          <div class="line-meta">
-            <span class="card-tag" style="align-self:flex-start;">Tag</span>
-            <h3><a href="product.html">Product Title</a></h3>
-            <span class="card-meta">Size / Condition</span>
-            <span class="card-price">$00</span>
-          </div>
-          <div class="line-actions">
-            <button class="btn btn--sm" type="button">Remove</button>
-          </div>
-        </li>
-        </ul>
+        <ul class="line-items" data-cart-items></ul>
 
         <aside class="summary" aria-labelledby="sum-title">
           <h2 id="sum-title">Summary</h2>
-          <div class="summary-row"><span>Subtotal</span><span>$00</span></div>
-          <div class="summary-row"><span>Shipping</span><span>$00</span></div>
-          <div class="summary-row"><span>Tax</span><span>$00</span></div>
-          <div class="summary-row summary-row--total"><span>Total</span><span>$00</span></div>
+          <div class="summary-row"><span>Subtotal</span><span data-sum="subtotal">$00</span></div>
+          <div class="summary-row"><span>Shipping</span><span data-sum="shipping">$00</span></div>
+          <div class="summary-row"><span>Tax</span><span data-sum="tax">$00</span></div>
+          <div class="summary-row summary-row--total"><span>Total</span><span data-sum="total">$00</span></div>
           <div class="field">
             <label for="promo">Promo Code</label>
             <input id="promo" type="text">
@@ -139,6 +103,8 @@
 </svg>
 
 </div>
+<script src="store.js"></script>
+<script src="render.js"></script>
 <script src="design.js"></script>
 </body>
 </html>

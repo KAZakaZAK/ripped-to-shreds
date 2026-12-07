@@ -10,11 +10,6 @@
       menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     });
   }
-  rts.querySelectorAll('.pc-add').forEach(function (b) {
-    b.addEventListener('click', function () {
-      b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
-    });
-  });
   rts.querySelectorAll('.sizes').forEach(function (g) {
     g.addEventListener('click', function (e) {
       var t = e.target.closest('.size');

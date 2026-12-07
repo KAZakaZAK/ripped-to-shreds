@@ -1,0 +1,36 @@
+/* Brand type.
+   Macabro Danger is a paid font (Rodrigo Typo). Until the web license is bought,
+   the stack falls back to Anton, so nothing breaks.
+
+   To switch it on:
+   1. Put the licensed WOFF2 file at fonts/MacabroDanger-Regular.woff2
+   2. Uncomment the @font-face block below.
+   Do not commit desktop OTF/TTF files. This repo is public. */
+
+/*
+@font-face {
+  font-family: 'Macabro Danger';
+  src: url('fonts/MacabroDanger-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+:root {
+  --font-brand: 'Macabro Danger', 'Anton', Impact, sans-serif;
+  --font-display: 'Anton', Impact, sans-serif;
+}
+
+/* Grunge face: logo and big headings only. */
+.rts .logo,
+.rts h1.disp,
+.rts .h2,
+.rts .feat-h,
+.rts .pname,
+.rts .big { font-family: var(--font-brand); }
+
+/* Keep prices and card titles on the legible display face. */
+.rts .pc-title,
+.rts .pc-price,
+.rts .pprice { font-family: var(--font-display); }

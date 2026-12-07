@@ -1,0 +1,14 @@
+{
+  "_note": "Placeholder catalog. Prices are test values, not real. Replace with the Shopify Storefront API later (see store.js getProducts).",
+  "products": [
+    { "id": "band-tee", "title": "Band tee", "category": "Tees", "size": "L", "condition": "Worn in", "price": 28, "tag": "1 of 1", "era": "1990s", "pitToPit": 22, "length": 28, "image": null, "story": "Product story and flaw notes go here. Call out stains, rips and repairs honestly. That is the charm." },
+    { "id": "flannel-shirt", "title": "Flannel shirt", "category": "Flannels", "size": "M", "condition": "Good", "price": 36, "tag": "New", "image": null },
+    { "id": "denim-jacket", "title": "Denim jacket", "category": "Denim", "size": "XL", "condition": "Distressed", "price": 68, "tag": "1 of 1", "image": null },
+    { "id": "leather-belt", "title": "Leather belt", "category": "Accessories", "size": "One size", "condition": "Good", "price": 22, "tag": "1 of 1", "image": null },
+    { "id": "sequin-top", "title": "Sequin top", "category": "Tees", "size": "S", "condition": "Mint", "price": 44, "tag": "New", "image": null },
+    { "id": "cargo-pants", "title": "Cargo pants", "category": "Bottoms", "size": "32", "condition": "Worn in", "price": 52, "tag": "1 of 1", "image": null },
+    { "id": "zip-hoodie", "title": "Zip hoodie", "category": "Jackets", "size": "M", "condition": "Good", "price": 48, "tag": "1 of 1", "image": null },
+    { "id": "studded-cuff", "title": "Studded cuff", "category": "Accessories", "size": "One size", "condition": "Good", "price": 18, "tag": "New", "image": null },
+    { "id": "work-jacket", "title": "Work jacket", "category": "Jackets", "size": "L", "condition": "Worn in", "price": 74, "tag": "1 of 1", "image": null }
+  ]
+}
