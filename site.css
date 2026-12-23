@@ -62,7 +62,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: #FFFFFF; }
 
-.rts { position: relative; overflow: hidden; container-type: inline-size; background: var(--paper); color: var(--ink); font-family: 'Archivo', Arial, sans-serif; font-size: 16px; line-height: 1.45; }
+.rts { position: relative; overflow: hidden; container-type: inline-size; background: var(--paper); color: var(--ink); font-family: 'Rubik', Arial, sans-serif; font-size: 16px; line-height: 1.45; }
 :where(.rts) a { color: inherit; }
 .rts h1, .rts h2, .rts h3, .rts p, .rts ul, .rts dl, .rts dd { margin: 0; padding: 0; }
 .rts ul { list-style: none; }
