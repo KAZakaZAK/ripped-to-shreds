@@ -23,4 +23,11 @@
       t.setAttribute('aria-pressed', 'true');
     });
   });
+  var fdet = rts.querySelector('.fdet');
+  if (fdet) {
+    var narrow = window.matchMedia('(max-width: 900px)');
+    var sync = function () { fdet.open = !narrow.matches; };
+    narrow.addEventListener('change', sync);
+    sync();
+  }
 })();
