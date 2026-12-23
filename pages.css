@@ -146,3 +146,4 @@
 @media (max-width: 360px) {
   .rts .prose h2 { font-size: 28px; }
 }
+.rts .card-price, .rts .summary-row--total { font-family: 'macabrodanger-regular', 'Anton', Impact, sans-serif; }
