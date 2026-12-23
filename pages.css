@@ -147,3 +147,4 @@
   .rts .prose h2 { font-size: 28px; }
 }
 .rts .card-price, .rts .summary-row--total { font-family: 'macabrodanger-regular', 'Anton', Impact, sans-serif; }
+.rts .field select { -webkit-appearance: none; appearance: none; padding: 0 44px 0 16px; cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%); background-position: right 22px center, right 16px center; background-size: 6px 6px; background-repeat: no-repeat; }
