@@ -11,10 +11,14 @@
 <helmet>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'macabrodanger-regular';src:url('/_blob/3c7c71422134396d837502c137c6d6f5') format('woff2');font-display:swap}
+@font-face{font-family:'macabrodanger-shadow';src:url('/_blob/9ee69cbb41ea6ae8318809957cbf45a9') format('woff2');font-display:swap}
+@font-face{font-family:'macabrodanger-brush';src:url('/_blob/0ce9f7cdb5e1af93bffbf401fb976352') format('woff2');font-display:swap}
+@font-face{font-family:'macabrodanger-dingbat';src:url('/_blob/aa9aad3da2c27260ad151c3772acc571') format('woff2');font-display:swap}
 body{margin:0}
-.pcard{width:360px;background:#F7F4EE;border:3px solid #1E1A19;padding:24px;display:grid;gap:16px}
+.pcard{width:360px;background:#F0EFEB;border:3px solid #1E1A19;padding:24px;display:grid;gap:16px}
 .pc-head{display:grid;gap:4px;text-decoration:none}
-.pc-title{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:34px;line-height:1}
+.pc-title{font-family:'macabrodanger-regular','Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:34px;line-height:1}
 .pc-sub{font:400 12px 'Space Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#4A4642}
 .pc-media{display:block;text-decoration:none}
 .pc-media .cimg{border:0}
@@ -25,6 +29,9 @@ body{margin:0}
 .pc-add:hover{background:#F0D6CB;color:#1E1A19;border-color:#1E1A19}
 .pc-add[aria-pressed="true"]{background:#F0D6CB;color:#1E1A19}
 .pc-add:focus-visible,.pc-head:focus-visible,.pc-media:focus-visible{outline:3px solid #323B34;outline-offset:3px}
+
+/* prices: Type 1 */
+.rts .pc-price, .rts .pc-price .disp, .rts .pprice { font-family: 'macabrodanger-regular', 'Anton', sans-serif; }
 </style>
 </helmet>
 <div class="rts" style="width: 480px; height: 700px; display: flex; align-items: center; justify-content: center;">
@@ -41,7 +48,7 @@ body{margin:0}
     </a>
     <div class="pc-foot">
       <div class="pc-price">
-        <span class="disp">$00</span>
+        <span class="disp">$00.00</span>
         <span class="cmeta">One of one</span>
       </div>
       <button class="pc-add" type="button" aria-label="Add Band tee to cart" aria-pressed="{{pressed}}" onClick="{{toggle}}">

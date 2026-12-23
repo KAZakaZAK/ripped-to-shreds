@@ -325,5 +325,12 @@ body { margin: 0; background: #FFFFFF; }
   .big { font-size: 52px; margin-top: 40px; white-space: normal; }
   .legal { margin-top: 24px; }
 }
-/* prices stay in Anton for legibility */
-.cprice, .pprice, .pc-price { font-family: 'Anton', Impact, sans-serif; }
+/* prices: Type 1 */
+.cprice, .pprice, .pc-price, .rts .card-price, .rts .summary-row--total { font-family: 'macabrodanger-regular', 'Anton', Impact, sans-serif; }
+/* old price: small above the new one, struck with Brush H at its own width */
+.pc-prices { display: inline-block; position: relative; }
+.was { font: 400 14px/1 'macabrodanger-regular', 'Anton', Impact, sans-serif; color: #6E6963; position: absolute; left: 0; bottom: 100%; margin-bottom: 2px; white-space: nowrap; text-decoration: none; }
+.was::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: .6em; margin-top: -.3em; transform: rotate(-6deg); background: currentColor; -webkit-mask: url(brush-h.png) center / 100% 100% no-repeat; mask: url(brush-h.png) center / 100% 100% no-repeat; }
+/* cards line up whether a title runs one line or two */
+.rts .pc-title { line-height: 1.1; height: 2.2em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.rts .pc-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

@@ -11,7 +11,21 @@
 <helmet>
 <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo:wght@400;600;700&amp;family=Archivo+Black&amp;family=Road+Rage&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'macabrodanger-regular';src:url('/_blob/3c7c71422134396d837502c137c6d6f5') format('woff2');font-display:swap}
+@font-face{font-family:'macabrodanger-shadow';src:url('/_blob/9ee69cbb41ea6ae8318809957cbf45a9') format('woff2');font-display:swap}
+@font-face{font-family:'macabrodanger-brush';src:url('/_blob/0ce9f7cdb5e1af93bffbf401fb976352') format('woff2');font-display:swap}
+@font-face{font-family:'macabrodanger-dingbat';src:url('/_blob/aa9aad3da2c27260ad151c3772acc571') format('woff2');font-display:swap}
 body{margin:0; }
+
+/* prices: Type 1 */
+.rts .pc-price, .rts .pc-price .disp, .rts .pprice { font-family: 'macabrodanger-regular', 'Anton', sans-serif; }
+.rts .key, .rts .cutline.key-cut { position: relative; display: inline-block; }
+.rts .key::after, .rts .key-cut::after { content: ""; position: absolute; left: -4%; right: -8%; bottom: -.16em; height: .2em; background: currentColor; -webkit-mask: url(/_blob/48c5b5fec5e8e38be0710d2a66a7a3c7) center / 100% 100% no-repeat; mask: url(/_blob/48c5b5fec5e8e38be0710d2a66a7a3c7) center / 100% 100% no-repeat; }
+.rts .cutline.key-cut { margin-bottom: .36em; }
+.rts .key-cut::after { bottom: -.34em; background: var(--ink); }
+.rts .pc-prices { display: inline-block; position: relative; }
+.rts .was { font: 400 14px/1 'macabrodanger-regular', 'Anton', sans-serif; color: #6E6963; position: absolute; left: 0; bottom: 100%; margin-bottom: 2px; white-space: nowrap; text-decoration: none; }
+.rts .was::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: .6em; margin-top: -.3em; transform: rotate(-6deg); background: currentColor; -webkit-mask: url(/_blob/52182078c83b6917e11c46300d0966a0) center / 100% 100% no-repeat; mask: url(/_blob/52182078c83b6917e11c46300d0966a0) center / 100% 100% no-repeat; }
 </style>
 </helmet>
 <div class="rts" style="background-color: #FFFFFF">
@@ -19,7 +33,7 @@ body{margin:0; }
 <div class="strip">Store hours: Tue-Sat 11-7 / Sun 12-6 / Mon closed for buying</div>
 
 <header class="hdr">
-  <a class="logo disp ink-sm" href="Main.dc.html" aria-label="Ripped to Shreds home"><span>Ripped to<br>Shreds</span></a>
+  <a class="logo" href="Main.dc.html" aria-label="Ripped to Shreds home" style="background: none; padding: 0;"><img src="/_blob/5051aaed4adcc03e92e8a1970e2eeac8" alt="" style="width: 147px; height: 80px; object-fit: contain; display: block;"></a>
   <nav class="nav" aria-label="Primary">
     <a href="Shop.dc.html">Shop</a>
     <a href="#drops">Drops</a>
@@ -59,7 +73,7 @@ body{margin:0; }
 
 <section class="sec" aria-labelledby="grid-title">
   <div class="sec-head">
-    <h2 class="disp h2 ink" id="grid-title">Fresh pulls</h2>
+    <h2 class="disp h2 ink" id="grid-title">Fresh <span class="key">pulls</span></h2>
     <a class="tlink" href="Shop.dc.html">View all</a>
   </div>
   <div class="chips" role="group" aria-label="Filter products">
@@ -83,7 +97,7 @@ body{margin:0; }
           </div>
         </a>
         <div class="pc-foot">
-          <span class="disp pc-price">{{item.price}}</span>
+          <span class="pc-prices"><sc-if value="{{item.regular}}" hint-placeholder-val="{{ true }}"><span class="disp pc-price">{{item.price}}</span></sc-if><sc-if value="{{item.sale}}" hint-placeholder-val="{{ false }}"><span class="disp pc-price sale">{{item.price}}</span><s class="was">{{item.was}}</s></sc-if></span>
           <button class="pc-add" type="button" aria-label="Add {{item.title}} to cart" aria-pressed="{{item.pressed}}" onClick="{{item.toggle}}">
             <sc-if value="{{item.notAdded}}" hint-placeholder-val="{{ true }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 4v16M4 12h16"></path></svg></sc-if>
             <sc-if value="{{item.added}}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg></sc-if>
@@ -96,7 +110,7 @@ body{margin:0; }
 
 <section class="sec sec-dark" id="scene" aria-labelledby="scene-title">
   <div class="sec-head">
-    <h2 class="disp h2 ink" id="scene-title">The scene</h2>
+    <h2 class="disp h2 ink" id="scene-title">The <span class="key">scene</span></h2>
     <a class="tlink" href="#scene" style="color: var(--paper);">All spotlights</a>
   </div>
   <div class="cgrid">
@@ -156,7 +170,7 @@ body{margin:0; }
       </form>
     </div>
   </div>
-  <div class="disp big ink" aria-hidden="true">Ripped to Shreds</div>
+  <img src="/_blob/5051aaed4adcc03e92e8a1970e2eeac8" alt="Ripped to Shreds" style="width: 110px; height: 60px; object-fit: contain; object-position: left bottom; display: block; margin: 48px 0 20px;">
   <p class="legal">© Ripped to Shreds. All rights reserved.</p>
 </footer>
 
@@ -176,14 +190,14 @@ class Component extends DCLogic {
     return {
       
       items: [
-        { title: 'Band tee', meta: 'L / Worn in', price: '$00', tag: '1 of 1', taped: true },
-        { title: 'Flannel shirt', meta: 'M / Good', price: '$00', tag: 'New', taped: false },
-        { title: 'Denim jacket', meta: 'XL / Distressed', price: '$00', tag: '1 of 1', taped: false },
-        { title: 'Leather belt', meta: 'One size / Good', price: '$00', tag: 'Local pick', taped: false },
-        { title: 'Sequin top', meta: 'S / Mint', price: '$00', tag: 'New', taped: true },
-        { title: 'Cargo pants', meta: '32 / Worn in', price: '$00', tag: '1 of 1', taped: false },
-        { title: 'Zip hoodie', meta: 'M / Good', price: '$00', tag: 'New', taped: false },
-        { title: 'Studded cuff', meta: 'One size / Good', price: '$00', tag: 'Local pick', taped: false }
+        { title: 'Band tee', meta: 'L / Worn in', price: '$00.00', tag: '1 of 1', regular: true, taped: true },
+        { title: 'Flannel shirt', meta: 'M / Good', price: '$00.00', tag: 'Sale', sale: true, was: '$00.00', taped: false },
+        { title: 'Denim jacket', meta: 'XL / Distressed', price: '$00.00', tag: '1 of 1', regular: true, taped: false },
+        { title: 'Leather belt', meta: 'One size / Good', price: '$00.00', tag: 'Local pick', regular: true, taped: false },
+        { title: 'Sequin top', meta: 'S / Mint', price: '$00.00', tag: 'New', regular: true, taped: true },
+        { title: 'Cargo pants', meta: '32 / Worn in', price: '$00.00', tag: '1 of 1', regular: true, taped: false },
+        { title: 'Zip hoodie', meta: 'M / Good', price: '$00.00', tag: 'New', regular: true, taped: false },
+        { title: 'Studded cuff', meta: 'One size / Good', price: '$00.00', tag: 'Local pick', regular: true, taped: false }
       ].map((it, i) => ({ ...it, added: !!this.state.added[i], notAdded: !this.state.added[i], pressed: this.state.added[i] ? 'true' : 'false', toggle: () => this.setState({ added: { ...this.state.added, [i]: !this.state.added[i] } }) }))
     };
   }
