@@ -1,4 +1,64 @@
-:root { --ink: #1E1A19; --paper: #FFFFFF; --paper2: #D4CFC8; --brick: #323B34; --hover: #F0D6CB; --muted: #4A4642; --dim: #D4CFC8; --blush: #F0D6CB; --tint: #E9E5E0; }
+/*!
+ * Web Fonts from Fontspring.com
+ *
+ * All OpenType features and all extended glyphs have been removed.
+ * Fully installable fonts can be purchased at https://www.fontspring.com
+ *
+ * The fonts included in this stylesheet are subject to the End User License you purchased
+ * from Fontspring. The fonts are protected under domestic and international trademark and 
+ * copyright law. You are prohibited from modifying, reverse engineering, duplicating, or
+ * distributing this font software.
+ *
+ * (c) 2010-2026 Fontspring
+ *
+ *
+ *
+ *
+ * The fonts included are copyrighted by the vendor listed below.
+ *
+ * Vendor:      Rodrigo Typo
+ * License URL: https://www.fontspring.com/licenses/rodrigo-typo/webfont
+ *
+ *
+ */
+
+@font-face {
+    font-family: 'macabrodanger-brush';
+    src: url('fonts/macabrodanger-brush-webfont.woff2') format('woff2'),
+         url('fonts/macabrodanger-brush-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'macabrodanger-dingbat';
+    src: url('fonts/macabrodanger-dingbat-webfont.woff2') format('woff2'),
+         url('fonts/macabrodanger-dingbat-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'macabrodanger-regular';
+    src: url('fonts/macabrodanger-regular-webfont.woff2') format('woff2'),
+         url('fonts/macabrodanger-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'macabrodanger-shadow';
+    src: url('fonts/macabrodanger-shadow-webfont.woff2') format('woff2'),
+         url('fonts/macabrodanger-shadow-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root { --display: 'macabrodanger-regular', 'Anton', Impact, sans-serif; --ink: #1E1A19; --paper: #FFFFFF; --paper2: #D4CFC8; --brick: #323B34; --hover: #F0D6CB; --muted: #4A4642; --dim: #D4CFC8; --blush: #F0D6CB; --tint: #E9E5E0; }
 * { box-sizing: border-box; }
 body { margin: 0; background: #FFFFFF; }
 
@@ -10,7 +70,7 @@ body { margin: 0; background: #FFFFFF; }
 .rts :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .rts .sec-dark :focus-visible, .rts .strip :focus-visible { outline-color: var(--paper); }
 
-.disp { font-family: 'Anton', Impact, sans-serif; font-weight: 400; text-transform: uppercase; line-height: .92; letter-spacing: .005em; }
+.disp { font-family: var(--display); font-weight: 400; text-transform: uppercase; line-height: .92; letter-spacing: .005em; }
 .mono { font-family: 'Space Mono', monospace; text-transform: uppercase; letter-spacing: .08em; }
 .ink { filter: none; }
 .ink-sm { filter: url(#ink-sm); }
@@ -68,7 +128,7 @@ body { margin: 0; background: #FFFFFF; }
 
 /* cut-paper headline strips */
 .cut { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; margin: 0; }
-.cutline { display: inline-block; background: var(--ink); color: var(--paper); font-family: 'Archivo Black', 'Anton', sans-serif; text-transform: uppercase; font-size: clamp(32px, 4.6cqw, 68px); line-height: 1; letter-spacing: .06em; padding: .14em .32em .1em; border: 0; filter: url(#ink-sm); transform: rotate(-1.2deg); transform-origin: center; }
+.cutline { display: inline-block; background: var(--ink); color: var(--paper); font-family: 'macabrodanger-regular', 'Archivo Black', 'Anton', sans-serif; text-transform: uppercase; font-size: clamp(32px, 4.6cqw, 68px); line-height: 1; letter-spacing: .06em; padding: .14em .32em .1em; border: 0; filter: url(#ink-sm); transform: rotate(-1.2deg); transform-origin: center; }
 .cutline:nth-child(2) { margin-left: 28px; transform: rotate(.9deg); }
 .cutline:nth-child(3) { transform: rotate(-.6deg); }
 .rts h1.disp, .rts .h2, .rts .feat-h { transform-origin: center; }
@@ -135,7 +195,7 @@ body { margin: 0; background: #FFFFFF; }
 .fcol a:hover { text-decoration: underline; text-decoration-color: var(--hover); text-decoration-thickness: 3px; }
 .nl { display: flex; gap: 8px; }
 .nl input { flex: 1; min-width: 0; min-height: 48px; border: 3px solid var(--ink); background: var(--paper); padding: 0 12px; font-size: 16px; }
-.big { font-size: clamp(48px, 11cqw, 170px); line-height: .85; white-space: nowrap; margin-top: 56px; }
+.big { font-size: clamp(48px, 8.8cqw, 170px); line-height: .85; white-space: nowrap; margin-top: 56px; }
 .legal { margin: 0 -64px; padding: 16px 64px; background: var(--ink); color: var(--paper); font: 400 11px 'Space Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }
 
 /* page head, breadcrumb */
@@ -227,7 +287,7 @@ body { margin: 0; background: #FFFFFF; }
 /* product card */
 .pcard{list-style:none;background:#F0EFEB;border:3px solid var(--ink);padding:16px;display:grid;gap:12px;align-content:start}
 .pc-head{display:grid;gap:4px;text-decoration:none;color:inherit}
-.pc-title{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:26px;line-height:1;margin:0}
+.pc-title{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:26px;line-height:1;margin:0}
 .pc-sub{font:400 12px 'Space Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
 .pc-media{display:block;text-decoration:none}
 .pc-media .cimg{border:0}
@@ -262,3 +322,5 @@ body { margin: 0; background: #FFFFFF; }
   .big { font-size: 52px; margin-top: 40px; white-space: normal; }
   .legal { margin-top: 24px; }
 }
+/* prices stay in Anton for legibility */
+.cprice, .pprice, .pc-price { font-family: 'Anton', Impact, sans-serif; }

@@ -9,12 +9,12 @@
 
 /* page head */
 .rts .phead .wrap { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
-.rts .phead h1, .rts .hero-copy h1 { font: 400 clamp(56px, 8cqw, 112px)/.95 'Anton', Impact, sans-serif; text-transform: uppercase; margin: 0; }
+.rts .phead h1, .rts .hero-copy h1 { font: 400 clamp(56px, 8cqw, 112px)/.95 var(--display); text-transform: uppercase; margin: 0; }
 .rts .phead p { max-width: 56ch; color: var(--muted); margin: 0; }
 .rts .phead p a, .rts .prose a, .rts .help a { text-decoration: underline; text-underline-offset: 3px; }
 .rts .eyebrow { display: inline-block; font: 700 12px 'Space Mono', monospace; letter-spacing: .1em; text-transform: uppercase; background: var(--ink); color: var(--paper); padding: 4px 8px; margin: 0; }
-.rts .sec-head h2, .rts .sec h2 { font: 400 clamp(36px, 4.4cqw, 64px)/1 'Anton', Impact, sans-serif; text-transform: uppercase; margin: 0; }
-.rts .sec h3 { font: 400 24px/1.05 'Anton', Impact, sans-serif; text-transform: uppercase; margin: 0; }
+.rts .sec-head h2, .rts .sec h2 { font: 400 clamp(36px, 4.4cqw, 64px)/1 var(--display); text-transform: uppercase; margin: 0; }
+.rts .sec h3 { font: 400 24px/1.05 var(--display); text-transform: uppercase; margin: 0; }
 .rts .sec h4 { font: 700 14px 'Space Mono', monospace; text-transform: uppercase; letter-spacing: .08em; margin: 0; }
 .rts .sec p { margin: 0; }
 

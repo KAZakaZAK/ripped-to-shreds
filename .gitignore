@@ -1,0 +1,5 @@
+# Licensed webfonts: keep out of this public repo
+fonts/
+*.woff
+*.woff2
+*.otf
