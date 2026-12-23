@@ -334,3 +334,17 @@ body { margin: 0; background: #FFFFFF; }
 /* cards line up whether a title runs one line or two */
 .rts .pc-title { line-height: 1.1; height: 2.2em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .rts .pc-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* containment: nothing may push past its box */
+.pcard { container-type: inline-size; grid-template-columns: minmax(0, 1fr); }
+.pc-head { grid-template-columns: minmax(0, 1fr); }
+.rts .pcard .pc-title { font-size: min(24px, 13cqw); }
+.rts .pc-price { font-size: min(28px, 17cqw); }
+.pc-foot { flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .rts .pc-price { font-size: min(22px, 17cqw); }
+}
+.pc-prices:has(.was) { margin-top: 18px; }
+@media (min-width: 761px) and (max-width: 1100px) {
+  .shop .grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

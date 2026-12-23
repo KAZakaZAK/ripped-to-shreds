@@ -129,3 +129,20 @@
   .rts .phead h1 { font-size: 52px; }
 }
 .rts .crumb li { display: inline-flex; align-items: center; min-height: 32px; }
+
+/* containment: nothing may push past its box */
+.rts .summary, .rts .panel, .rts .prose, .rts .steps li { grid-template-columns: minmax(0, 1fr); }
+.rts .summary, .rts .steps li { container-type: inline-size; }
+.rts .summary h2 { font-size: clamp(30px, 15cqw, 52px); }
+.rts .steps li h3 { font-size: min(22px, 12cqw); }
+.rts .phead .wrap > * { max-width: 100%; }
+@media (max-width: 1000px) {
+  .rts .cart-layout { grid-template-columns: minmax(0, 1fr); }
+  .rts .steps { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .rts .phead h1 { font-size: min(52px, 13cqw); }
+}
+@media (max-width: 360px) {
+  .rts .prose h2 { font-size: 28px; }
+}
